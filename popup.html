@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Basic Extension</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>My Basic Extension</h1>
+    </header>
+    
+    <main>
+      <div class="status">
+        <p id="status-text">Extension is ready!</p>
+      </div>
+      
+      <div class="actions">
+        <button id="check-blocking-btn" class="btn secondary">Check Blocking</button>
+        <button id="get-page-info-btn" class="btn secondary">Get Page Info</button>
+        <button id="apply-blocking-btn" class="btn primary">Block</button>
+        <button id="disable-blocking-btn" class="btn secondary">Unblock</button>
+        <button id="clear-rule-btn" class="btn secondary">Clear Rule</button>
+      </div>
+      
+      <div class="info">
+        <p>Blocking Status: <span id="blocking-status">Unknown</span></p>
+      </div>
+      
+      <div class="info" id="page-info" style="display: none;">
+        <h3>Page Information</h3>
+        <p>URL: <span id="page-url">-</span></p>
+        <p>Title: <span id="page-title">-</span></p>
+        <p>Links: <span id="page-links">-</span></p>
+        <p>Images: <span id="page-images">-</span></p>
+      </div>
+    </main>
+    
+    <footer>
+      <p class="version">v1.0.0</p>
+    </footer>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
